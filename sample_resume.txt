@@ -1,0 +1,46 @@
+ALEX RIVERA
+San Francisco, CA | (555) 019-2834 | alex.rivera@email.com | github.com/alexrivera | linkedin.com/in/alex-rivera-dev
+
+PROFESSIONAL SUMMARY
+Dynamic and results-driven Software Engineer with 3+ years of experience building high-performance web applications and implementing machine learning pipelines. Proficient in full-stack JavaScript frameworks, Python data ecosystem, and cloud architecture. Proven track record of optimizing application speeds, leading technical modules, and collaborating in agile squads to deliver scalable cloud-native products.
+
+TECHNICAL SKILLS
+* Programming Languages: Python, JavaScript, TypeScript, SQL, HTML5, CSS3, Bash
+* Web Development: React.js, Next.js, Node.js, Express, Tailwind CSS, REST APIs, GraphQL
+* AI/Machine Learning: Scikit-Learn, Pandas, NumPy, TensorFlow, Natural Language Processing (NLP), Linear Regression
+* Cloud & DevOps: AWS (EC2, S3, IAM, Lambda), Docker, Git, GitHub Actions, CI/CD, Linux
+* Databases: PostgreSQL, MongoDB, MySQL, Redis
+
+PROFESSIONAL EXPERIENCE
+Software Engineer | InnovateTech Solutions, San Francisco, CA
+June 2024 – Present
+* Led the migration of a legacy monolithic frontend to React.js and Next.js, resulting in a 45% increase in initial page load speed and a 15% boost in user retention.
+* Designed and implemented secure RESTful APIs using Node.js and Express, integrated with a MongoDB cluster handling 10,000+ daily active users.
+* Created an automated CI/CD pipeline using GitHub Actions and Docker, reducing deployment time from 40 minutes to under 8 minutes with zero-downtime rollouts.
+* Collaborated with product management to define tech requirements and deliver features in 2-week sprints.
+
+Junior Data Analyst (Internship) | QuantData Analytics, Seattle, WA
+September 2023 – April 2024
+* Preprocessed and cleaned large structured datasets using Python, Pandas, and NumPy, removing anomalies and improving data quality by 30%.
+* Built predictive classification models using Scikit-Learn to analyze customer churn, achieving an accuracy score of 88% and aiding retention strategies.
+* Generated interactive, executive-facing dashboards using Tableau and SQL queries to visualize weekly marketing campaign metrics.
+* Utilized SQL queries on PostgreSQL databases to run complex aggregations for executive reporting.
+
+KEY PROJECTS
+Smart-Task Manager | React, Node.js, MongoDB, Docker
+* Designed a responsive project management web app with drag-and-drop task flows and user authentication.
+* Implemented real-time communication using Web Sockets and containerized the setup for seamless local hosting.
+
+Resume Category Classifier | Python, NLP, Scikit-Learn, Pandas
+* Created a lightweight NLP pipeline in Python that extracts text from files, removes stop words, and categorizes documents.
+* Built a TF-IDF vectorizer and trained a Multinomial Naive Bayes classifier to achieve 92% classification accuracy on test resumes.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | Graduated May 2024
+* GPA: 3.8/4.0
+* Key Coursework: Software Engineering, Database Systems, Data Structures & Algorithms, Applied Machine Learning, Probability and Statistics.
+
+CERTIFICATIONS
+* AWS Certified Solutions Architect – Associate (2025)
+* FreeCodeCamp Responsive Web Design Certificate (2023)
